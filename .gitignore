@@ -1,0 +1,11 @@
+# theodore-marshall-74 local ignores (94e5e3)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+.ruff_cache/
