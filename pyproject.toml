@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flow-csv-filter"
+version = "0.6.8"
+description = "Lightweight Python CLI utility (94e5e3) for csv filter with clean stdout formatting."
+authors = [{ name = "theodore-marshall-74" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+csv-filter = "csv_filter.cli:main"
